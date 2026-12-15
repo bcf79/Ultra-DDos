@@ -59,22 +59,17 @@ Package: 154 MB
 
 --------
 
-## Find Me 
-[![Github](https://img.shields.io/badge/Reddit-MishaKorzhik-red?style=for-the-badge&logo=reddit)](https://www.reddit.com/u/Necessary_Mammoth368?utm_medium=android_app&utm_source=share)
-[![Github](https://img.shields.io/badge/TELEGRAM-MishaKorzhik-orange?style=for-the-badge&logo=telegram)](https://t.me/ubp2q)
-[![Github](https://img.shields.io/badge/GitHub-MishaKorzhik-yellow?style=for-the-badge&logo=github)](https://github.com/mishakorzik)
-[![Github](https://img.shields.io/badge/Twitter-MishaKorzhik-blue?style=for-the-badge&logo=twitter)](https://twitter.com/MishaKorzhik)
-[![Github](https://img.shields.io/badge/Discord-He1Zen-blue?style=for-the-badge&logo=discord)](https://discord.gg/xwpMuMYW57)
+
 
 ## I recommend watching
 
-1.<a href="https://github.com/mishakorzik/qiq">qiq - Useful batch installer</a> <br>
-2.<a href="https://github.com/mishakorzik/Gmail-Hack">Gmail-Hack - Easy email hacking</a> <br>
-3.<a href="https://github.com/mishakorzik/AdminHack">AdminHack - Hacking bad sites</a> <br>
-4.<a href="https://github.com/mishakorzik/Infect">Infect - Easy virus creation</a> <br>
-5.<a href="https://github.com/mishakorzik/Free-Proxy">Free-Proxy - Lots of free proxy servers</a> <br>
-6.<a href="https://github.com/mishakorzik/IpHack">IpHack - Easy Tracking smartphones</a> <br>
-7.<a href="https://github.com/mishakorzik/UserFinder">UserFinder - Find users in social</a> <br>
+1.<a href="https://github.com/bcf79/qiq">qiq - Useful batch installer</a> <br>
+2.<a href="https://github.com/bcf79/Gmail-Hack">Gmail-Hack - Easy email hacking</a> <br>
+3.<a href="https://github.com/bcf79/AdminHack">AdminHack - Hacking bad sites</a> <br>
+4.<a href="https://github.com/bcf79/Infect">Infect - Easy virus creation</a> <br>
+5.<a href="https://github.com/bcf79/Free-Proxy">Free-Proxy - Lots of free proxy servers</a> <br>
+6.<a href="https://github.com/bcf79/IpHack">IpHack - Easy Tracking smartphones</a> <br>
+7.<a href="https://github.com/bcf79/UserFinder">UserFinder - Find users in social</a> <br>
 
 #### Here are the repositories that I recommend you look at. below are people who liked and forked the repository
 
@@ -84,6 +79,4 @@ Package: 154 MB
 
 ###### Статья носит исследовательский характер. Она адресована специалистам по безопасности и тем, кто собирается ими стать. При ее написании использовались общедоступные базы данных. Ни редакция, ни автор не несут ответственности за неэтичное использование любых упомянутых здесь сведений. Team: He1Zen
 
-## Supporters
-[![Stargazers repo roster for @mishakorzik/Ultra-DDos](https://reporoster.com/stars/mishakorzik/Ultra-DDos)](https://github.com/mishakorzik/Ultra-DDos/stargazers)
-[![Forkers repo roster for @mishakorzik/Ultra-DDos](https://reporoster.com/forks/mishakorzik/Ultra-DDos)](https://github.com/mishakorzik/Ultra-DDos/members)
+
